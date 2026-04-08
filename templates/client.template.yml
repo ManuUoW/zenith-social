@@ -1,0 +1,27 @@
+# Zenith Client Configuration Template
+# Copy this file and fill in values for a new client
+
+business_name: "Rock Hotel Gibraltar"
+contact_name: "John Smith"
+whatsapp_number: "+35012345678"
+plan: growth  # starter | growth | premium
+platforms:
+  - instagram
+  - facebook
+  - twitter
+posts_per_month: 20
+monthly_fee: 399
+
+brand_voice:
+  tone: professional  # professional | casual | fun | inspirational
+  industry: "hospitality"
+  audience: "tourists and locals aged 25-55"
+  language: en  # en | es | both
+  keywords:
+    - Gibraltar
+    - luxury
+    - Mediterranean
+  hashtag_sets:
+    - ["#GibraltarHotel", "#RockHotel", "#Gibraltar"]
+    - ["#MediterraneanLife", "#LuxuryTravel", "#VisitGibraltar"]
+  custom_instructions: "Always mention the Rock of Gibraltar when relevant."
